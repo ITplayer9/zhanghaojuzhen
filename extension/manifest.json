@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Runway Batch Queue Helper",
+  "version": "0.1.0",
+  "description": "\u5728 Runway \u9875\u9762\u5185\u6ce8\u5165\u60ac\u6d6e\u961f\u5217\u9762\u677f\uff0c\u8f85\u52a9\u6279\u91cf\u4efb\u52a1\u6392\u961f\u5904\u7406\u3002",
+  "host_permissions": [
+    "https://app.runwayml.com/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://app.runwayml.com/*"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

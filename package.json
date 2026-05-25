@@ -1,0 +1,29 @@
+{
+  "name": "chrome-react-vue-content-js-3-2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check extension/content.js && node --check scripts/test-runway-content.mjs",
+    "broker:runway": "node ./scripts/task-broker.mjs",
+    "chrome:debug": "powershell -ExecutionPolicy Bypass -File ./scripts/start-runway-debug-chrome.ps1",
+    "inspect:runway": "node ./scripts/inspect-runway-dom.mjs",
+    "inspect:runway:model": "node ./scripts/inspect-runway-dom.mjs --open-model-menu",
+    "inspect:runway:json": "node ./scripts/inspect-runway-dom.mjs --output ./output/runway-dom-report.json",
+    "inspect:runway:live": "node ./scripts/raw-cdp-inspect-runway.mjs",
+    "inspect:runway:live:probe": "node ./scripts/raw-cdp-inspect-runway.mjs --probe-prompt-write",
+    "panel:runway": "node ./scripts/raw-cdp-capture-panel.mjs --live",
+    "panel:runway:preview": "node ./scripts/raw-cdp-capture-panel.mjs --preview",
+    "test:runway": "node ./scripts/test-runway-content.mjs",
+    "test:runway:real": "node ./scripts/test-runway-content.mjs --real",
+    "test:runway:local": "node ./scripts/test-runway-content.mjs --local"
+  },
+  "dependencies": {
+    "playwright-core": "^1.54.2"
+  },
+  "description": "Runway Chrome automation content script and DOM inspection helpers",
+  "main": "extension/content.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

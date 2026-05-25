@@ -1,0 +1,49 @@
+[RCQ-DEBUG] main:start {
+  useLocalBrowser: false,
+  realMode: true,
+  targetUrl: 'https://app.runwayml.com/video-tools/teams/sentuless/ai-tools/generate?mode=tools&tool=video&newSession=true'
+}
+[RCQ-DEBUG] Fetched CDP targets 6
+[RCQ-DEBUG] Selected target https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47
+[RCQ-DEBUG] runRealPageTests:start https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47
+[RCQ-DEBUG] runRealPageTests:injected
+[RCQ-DEBUG] runRealPageTests:done
+[RCQ-DEBUG] main:realPageTestsComplete { skipped: false }
+[RCQ-DEBUG] runRealSmokeTest:start real https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47
+[RCQ-DEBUG] runRealSmokeTest:injected
+[RCQ-DEBUG] runRealSmokeTest:bootstrapState {
+  beforeClearTrace: [ { time: 1779545787280, event: 'task-added', taskId: 1 } ],
+  beforeStart: { runMode: false, tasks: [ [Object] ], trace: [] },
+  afterStart: { runMode: true, tasks: [ [Object] ], trace: [ [Object] ] },
+  pageParameters: {
+    model: 'Seedance 2.0',
+    aspect: '16:9',
+    resolution: '720p',
+    duration: '5s'
+  },
+  stagedFiles: {
+    totalCount: 1,
+    duplicateNames: [],
+    duplicateAliases: [],
+    files: [ [Object] ]
+  },
+  runtimeConfig: {
+    busyStartTimeoutMs: 60000,
+    resultSettleTimeoutMs: 480000,
+    generateReadyTimeoutMs: 180000,
+    referenceReadyTimeoutMs: 45000
+  },
+  smokeState: {
+    mode: 'real',
+    prompt: 'Codex manual queue test prompt :: 2026-05-23T14:16:27.238Z',
+    interceptedBeforeGenerate: false,
+    generateClickable: false,
+    generateDescriptor: null,
+    taskId: null,
+    completedAt: 0,
+    message: ''
+  }
+}
+[RCQ-DEBUG] runRealSmokeTest:terminal [ { id: 1, status: 'ERROR', note: '执行失败' } ]
+[RCQ-DEBUG] runRealSmokeTest:done { timedOut: false, interceptedBeforeGenerate: false }
+[RCQ-DEBUG] main:finally

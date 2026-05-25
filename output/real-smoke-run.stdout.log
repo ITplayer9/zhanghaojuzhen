@@ -1,0 +1,987 @@
+
+> chrome-react-vue-content-js-3-2@1.0.0 test:runway:real
+> node ./scripts/test-runway-content.mjs --real
+
+{
+  "browserMode": "raw-cdp-target",
+  "targetUrl": "https://app.runwayml.com/video-tools/teams/sentuless/ai-tools/generate?mode=tools&tool=video&newSession=true",
+  "synthetic": {
+    "skipped": true,
+    "reason": "Synthetic tests run only in --local mode."
+  },
+  "real": {
+    "tests": [
+      {
+        "name": "real prompt node resolved to Lexical textbox",
+        "ok": true,
+        "id": null,
+        "tag": "div",
+        "role": "textbox",
+        "ariaLabel": "Prompt",
+        "dataTestId": null,
+        "text": "",
+        "rect": {
+          "x": 81,
+          "y": 168,
+          "width": 500,
+          "height": 806
+        }
+      },
+      {
+        "name": "real upload input detected",
+        "ok": true,
+        "signature": "3005826515",
+        "text": "ReferenceSeedance 2.0 supports text and multiple images/videos. Simply describe your scene or add references to begin. See Guide",
+        "mediaCount": 0,
+        "loadingCount": 0,
+        "closeCount": 0,
+        "previewCount": 0,
+        "triggerText": "Reference",
+        "inputCount": 1,
+        "mediaLoaded": true,
+        "empty": true
+      },
+      {
+        "name": "real reference trigger detected",
+        "ok": true,
+        "id": "react-aria1896008214-:rab:",
+        "tag": "button",
+        "role": null,
+        "ariaLabel": null,
+        "dataTestId": null,
+        "text": "Reference",
+        "rect": {
+          "x": 93,
+          "y": 106,
+          "width": 110,
+          "height": 62
+        }
+      },
+      {
+        "name": "real model trigger detected",
+        "ok": true,
+        "id": "react-aria1896008214-:r9q:",
+        "tag": "button",
+        "role": null,
+        "ariaLabel": "Video models",
+        "dataTestId": "select-base-model",
+        "text": "Seedance 2.0",
+        "rect": {
+          "x": 327,
+          "y": 1091,
+          "width": 136,
+          "height": 40
+        }
+      },
+      {
+        "name": "real aspect trigger detected",
+        "ok": true,
+        "id": "react-aria1896008214-:r8p:",
+        "tag": "button",
+        "role": null,
+        "ariaLabel": "Aspect ratio",
+        "dataTestId": null,
+        "text": "16:9",
+        "rect": {
+          "x": 390,
+          "y": 1035,
+          "width": 57,
+          "height": 28
+        }
+      },
+      {
+        "name": "real resolution trigger detected",
+        "ok": true,
+        "id": "react-aria1896008214-:rb7:",
+        "tag": "button",
+        "role": null,
+        "ariaLabel": "Resolution",
+        "dataTestId": null,
+        "text": "720p",
+        "rect": {
+          "x": 452,
+          "y": 1035,
+          "width": 46,
+          "height": 28
+        }
+      },
+      {
+        "name": "real duration trigger detected",
+        "ok": true,
+        "id": "react-aria1896008214-:r93:",
+        "tag": "button",
+        "role": null,
+        "ariaLabel": "Duration",
+        "dataTestId": null,
+        "text": "5s",
+        "rect": {
+          "x": 502,
+          "y": 1035,
+          "width": 48,
+          "height": 28
+        }
+      },
+      {
+        "name": "real generate trigger detected",
+        "ok": true,
+        "id": "react-aria1896008214-:rcu:",
+        "tag": "button",
+        "role": null,
+        "ariaLabel": null,
+        "dataTestId": null,
+        "text": "Generate",
+        "rect": {
+          "x": 469,
+          "y": 1091,
+          "width": 111,
+          "height": 40
+        }
+      },
+      {
+        "name": "real parameter sync closes model dialog",
+        "ok": true,
+        "modelDialogOpen": false
+      },
+      {
+        "name": "real prompt write: empty -> prompt",
+        "ok": true,
+        "first": "Real prompt A",
+        "second": "Real prompt B",
+        "third": ""
+      },
+      {
+        "name": "real prompt write: prompt A -> prompt B",
+        "ok": true,
+        "first": "Real prompt A",
+        "second": "Real prompt B",
+        "third": ""
+      },
+      {
+        "name": "real prompt write: prompt -> empty",
+        "ok": true,
+        "first": "Real prompt A",
+        "second": "Real prompt B",
+        "third": ""
+      },
+      {
+        "name": "real locator: reference beats visible fake",
+        "ok": true,
+        "controlKey": "reference"
+      },
+      {
+        "name": "real locator: model beats visible fake",
+        "ok": true,
+        "controlKey": "model"
+      },
+      {
+        "name": "real locator: aspect beats visible fake",
+        "ok": true,
+        "controlKey": "aspect"
+      },
+      {
+        "name": "real locator: resolution beats visible fake",
+        "ok": true,
+        "controlKey": "resolution"
+      },
+      {
+        "name": "real locator: duration beats visible fake",
+        "ok": true,
+        "controlKey": "duration"
+      },
+      {
+        "name": "real locator: generate beats visible fake",
+        "ok": true,
+        "controlKey": "generate"
+      }
+    ],
+    "page": {
+      "url": "https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47",
+      "title": "Runway",
+      "hasPrompt": true
+    },
+    "selectedTarget": {
+      "id": "70F0228BECC7B9AA7ECFDCD438A14E99",
+      "type": "page",
+      "title": "Runway",
+      "url": "https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47",
+      "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/70F0228BECC7B9AA7ECFDCD438A14E99"
+    },
+    "inspect": {
+      "promptInput": {
+        "id": null,
+        "tag": "div",
+        "role": "textbox",
+        "ariaLabel": "Prompt",
+        "dataTestId": null,
+        "text": "",
+        "rect": {
+          "x": 81,
+          "y": 168,
+          "width": 500,
+          "height": 806
+        }
+      },
+      "controls": {
+        "reference": {
+          "id": "react-aria1896008214-:rab:",
+          "tag": "button",
+          "role": null,
+          "ariaLabel": null,
+          "dataTestId": null,
+          "text": "Reference",
+          "rect": {
+            "x": 93,
+            "y": 106,
+            "width": 110,
+            "height": 62
+          }
+        },
+        "model": {
+          "id": "react-aria1896008214-:r9q:",
+          "tag": "button",
+          "role": null,
+          "ariaLabel": "Video models",
+          "dataTestId": "select-base-model",
+          "text": "Seedance 2.0",
+          "rect": {
+            "x": 327,
+            "y": 1091,
+            "width": 136,
+            "height": 40
+          }
+        },
+        "aspect": {
+          "id": "react-aria1896008214-:r8p:",
+          "tag": "button",
+          "role": null,
+          "ariaLabel": "Aspect ratio",
+          "dataTestId": null,
+          "text": "16:9",
+          "rect": {
+            "x": 390,
+            "y": 1035,
+            "width": 57,
+            "height": 28
+          }
+        },
+        "resolution": {
+          "id": "react-aria1896008214-:rb7:",
+          "tag": "button",
+          "role": null,
+          "ariaLabel": "Resolution",
+          "dataTestId": null,
+          "text": "720p",
+          "rect": {
+            "x": 452,
+            "y": 1035,
+            "width": 46,
+            "height": 28
+          }
+        },
+        "duration": {
+          "id": "react-aria1896008214-:r93:",
+          "tag": "button",
+          "role": null,
+          "ariaLabel": "Duration",
+          "dataTestId": null,
+          "text": "5s",
+          "rect": {
+            "x": 502,
+            "y": 1035,
+            "width": 48,
+            "height": 28
+          }
+        },
+        "generate": {
+          "id": "react-aria1896008214-:rcu:",
+          "tag": "button",
+          "role": null,
+          "ariaLabel": null,
+          "dataTestId": null,
+          "text": "Generate",
+          "rect": {
+            "x": 469,
+            "y": 1091,
+            "width": 111,
+            "height": 40
+          }
+        }
+      },
+      "resultSignals": {
+        "available": true,
+        "primaryCount": 0,
+        "secondaryCount": 0,
+        "mediaCount": 2,
+        "cardCount": 2,
+        "totalCount": 2
+      },
+      "pageParameters": {
+        "model": "Seedance 2.0",
+        "aspect": "16:9",
+        "resolution": "720p",
+        "duration": "5s"
+      },
+      "panelParameterOptions": {
+        "model": [
+          "Seedance 2.0",
+          "Kling 3.0 Pro",
+          "Gen-4.5",
+          "Kling O3 4K"
+        ],
+        "aspect": [
+          "16:9",
+          "21:9",
+          "4:3",
+          "1:1",
+          "3:4",
+          "9:16"
+        ],
+        "resolution": [
+          "480p",
+          "720p",
+          "1080p"
+        ],
+        "duration": [
+          "4s",
+          "5s",
+          "6s",
+          "7s",
+          "8s",
+          "9s",
+          "10s",
+          "11s",
+          "12s",
+          "13s",
+          "14s",
+          "15s"
+        ]
+      },
+      "referenceState": {
+        "signature": "3005826515",
+        "text": "ReferenceSeedance 2.0 supports text and multiple images/videos. Simply describe your scene or add references to begin. See Guide",
+        "mediaCount": 0,
+        "loadingCount": 0,
+        "closeCount": 0,
+        "previewCount": 0,
+        "triggerText": "Reference",
+        "inputCount": 1,
+        "mediaLoaded": true,
+        "empty": true
+      },
+      "stagedFiles": {
+        "totalCount": 0,
+        "duplicateNames": [],
+        "duplicateAliases": [],
+        "files": []
+      },
+      "runtimeConfig": {
+        "busyStartTimeoutMs": 15000,
+        "resultSettleTimeoutMs": 45000,
+        "generateReadyTimeoutMs": 180000,
+        "referenceReadyTimeoutMs": 18000
+      },
+      "runMode": false,
+      "preparingTaskId": null,
+      "smokeState": {
+        "mode": "real",
+        "prompt": "",
+        "interceptedBeforeGenerate": false,
+        "generateClickable": false,
+        "generateDescriptor": null,
+        "taskId": null,
+        "completedAt": 0,
+        "message": ""
+      },
+      "tasks": [
+        {
+          "id": 1,
+          "prompt": "",
+          "selectedEntryIds": [],
+          "selectedParams": {
+            "model": "Seedance 2.0",
+            "aspect": "16:9",
+            "resolution": "720p",
+            "duration": "5s"
+          },
+          "status": "PENDING",
+          "repeatCount": 1,
+          "repeatDone": 0,
+          "note": "等待调度",
+          "error": "",
+          "startedAt": 0,
+          "finishedAt": 0,
+          "baselineResultCount": 0,
+          "meta": {
+            "sawBusyState": false,
+            "readyStableTicks": 0,
+            "sawResultIncrease": false
+          }
+        }
+      ],
+      "trace": [
+        {
+          "time": 1779545786949,
+          "event": "task-added",
+          "taskId": 1
+        }
+      ]
+    },
+    "overlayState": {
+      "modelDialogOpen": false
+    },
+    "candidateDumps": {
+      "reference": [
+        {
+          "id": "react-aria1896008214-:rab:",
+          "score": 590,
+          "text": "Reference",
+          "ariaLabel": null,
+          "dataTestId": null,
+          "softDisabled": null,
+          "disabled": false,
+          "rect": {
+            "x": 93,
+            "y": 106,
+            "width": 110,
+            "height": 62
+          },
+          "center": {
+            "x": 147.67858123779297,
+            "y": 137.00000953674316
+          },
+          "actionable": true
+        }
+      ],
+      "model": [
+        {
+          "id": "react-aria1896008214-:r9q:",
+          "score": 890,
+          "text": "Seedance 2.0",
+          "ariaLabel": "Video models",
+          "dataTestId": "select-base-model",
+          "softDisabled": "false",
+          "disabled": false,
+          "rect": {
+            "x": 327,
+            "y": 1091,
+            "width": 136,
+            "height": 40
+          },
+          "center": {
+            "x": 395.4017868041992,
+            "y": 1111.4285888671875
+          },
+          "actionable": true
+        }
+      ],
+      "aspect": [
+        {
+          "id": "react-aria1896008214-:r8p:",
+          "score": 693,
+          "text": "16:9",
+          "ariaLabel": "Aspect ratio",
+          "dataTestId": null,
+          "softDisabled": null,
+          "disabled": false,
+          "rect": {
+            "x": 390,
+            "y": 1035,
+            "width": 57,
+            "height": 28
+          },
+          "center": {
+            "x": 419.0803623199463,
+            "y": 1048.8571786880493
+          },
+          "actionable": true
+        }
+      ],
+      "resolution": [
+        {
+          "id": "react-aria1896008214-:rb7:",
+          "score": 680,
+          "text": "720p",
+          "ariaLabel": "Resolution",
+          "dataTestId": null,
+          "softDisabled": null,
+          "disabled": false,
+          "rect": {
+            "x": 452,
+            "y": 1035,
+            "width": 46,
+            "height": 28
+          },
+          "center": {
+            "x": 474.83484077453613,
+            "y": 1048.8571786880493
+          },
+          "actionable": true
+        }
+      ],
+      "duration": [
+        {
+          "id": "react-aria1896008214-:r93:",
+          "score": 697,
+          "text": "5s",
+          "ariaLabel": "Duration",
+          "dataTestId": null,
+          "softDisabled": null,
+          "disabled": false,
+          "rect": {
+            "x": 502,
+            "y": 1035,
+            "width": 48,
+            "height": 28
+          },
+          "center": {
+            "x": 525.8526973724365,
+            "y": 1048.8571786880493
+          },
+          "actionable": true
+        }
+      ],
+      "generate": [
+        {
+          "id": "react-aria1896008214-:rcu:",
+          "score": 1017,
+          "text": "Generate",
+          "ariaLabel": null,
+          "dataTestId": null,
+          "softDisabled": "true",
+          "disabled": true,
+          "rect": {
+            "x": 469,
+            "y": 1091,
+            "width": 111,
+            "height": 40
+          },
+          "center": {
+            "x": 525.1741256713867,
+            "y": 1111.4285888671875
+          },
+          "actionable": true
+        }
+      ]
+    }
+  },
+  "realSmoke": {
+    "tests": [
+      {
+        "name": "real smoke: real submit repeat x2 completed with wipe between attempts",
+        "ok": false,
+        "mode": "real",
+        "pageUrl": "https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47",
+        "timedOut": false,
+        "interceptedBeforeGenerate": false,
+        "generateClickable": false,
+        "generateDescriptor": null,
+        "tasks": [
+          {
+            "id": 1,
+            "prompt": "Codex manual queue test prompt :: 2026-05-23T14:16:27.238Z",
+            "selectedEntryIds": [
+              "staged-1"
+            ],
+            "selectedParams": {
+              "model": "Seedance 2.0",
+              "aspect": "16:9",
+              "resolution": "720p",
+              "duration": "5s"
+            },
+            "status": "ERROR",
+            "repeatCount": 2,
+            "repeatDone": 0,
+            "note": "执行失败",
+            "error": "参考图区长时间未进入稳定完成状态。",
+            "startedAt": 0,
+            "finishedAt": 1779545892311,
+            "baselineResultCount": 0,
+            "meta": {
+              "sawBusyState": false,
+              "readyStableTicks": 0,
+              "sawResultIncrease": false
+            }
+          }
+        ],
+        "statusHistory": [
+          {
+            "time": 1779545787696,
+            "status": "PENDING",
+            "repeatDone": 0,
+            "repeatCount": 2,
+            "note": "等待调度"
+          },
+          {
+            "time": 1779545788553,
+            "status": "PENDING",
+            "repeatDone": 0,
+            "repeatCount": 2,
+            "note": "Clearing previous prompt"
+          },
+          {
+            "time": 1779545789421,
+            "status": "PENDING",
+            "repeatDone": 0,
+            "repeatCount": 2,
+            "note": "清空旧参考图"
+          },
+          {
+            "time": 1779545792003,
+            "status": "PENDING",
+            "repeatDone": 0,
+            "repeatCount": 2,
+            "note": "设置 Model"
+          },
+          {
+            "time": 1779545793745,
+            "status": "PENDING",
+            "repeatDone": 0,
+            "repeatCount": 2,
+            "note": "等待参考图缩略图加载完成"
+          },
+          {
+            "time": 1779545892473,
+            "status": "ERROR",
+            "repeatDone": 0,
+            "repeatCount": 2,
+            "note": "执行失败"
+          }
+        ],
+        "attempts": [
+          {
+            "attemptNo": 1,
+            "promptCleared": 1,
+            "referencesClearStarted": 1,
+            "referenceCloseClicks": 0,
+            "referencesCleared": 1,
+            "referencesUploaded": 1,
+            "referencesReady": 0,
+            "promptWritten": 0,
+            "generateClicks": 0,
+            "taskRunning": 0,
+            "busySeen": 0,
+            "resultIncrease": 0,
+            "repeatProgress": 0,
+            "completed": 0
+          },
+          {
+            "attemptNo": 2,
+            "promptCleared": 0,
+            "referencesClearStarted": 0,
+            "referenceCloseClicks": 0,
+            "referencesCleared": 0,
+            "referencesUploaded": 0,
+            "referencesReady": 0,
+            "promptWritten": 0,
+            "generateClicks": 0,
+            "taskRunning": 0,
+            "busySeen": 0,
+            "resultIncrease": 0,
+            "repeatProgress": 0,
+            "completed": 0
+          }
+        ],
+        "resultSignals": {
+          "available": true,
+          "primaryCount": 0,
+          "secondaryCount": 0,
+          "mediaCount": 2,
+          "cardCount": 2,
+          "totalCount": 2
+        },
+        "smokeState": {
+          "mode": "real",
+          "prompt": "Codex manual queue test prompt :: 2026-05-23T14:16:27.238Z",
+          "interceptedBeforeGenerate": false,
+          "generateClickable": false,
+          "generateDescriptor": null,
+          "taskId": null,
+          "completedAt": 0,
+          "message": ""
+        },
+        "message": "",
+        "referenceFixture": {
+          "label": "runway-panel-live.png",
+          "name": "runway-panel-live.png",
+          "type": "image/png",
+          "size": 1607714,
+          "relativePath": "output/runway-panel-live.png"
+        },
+        "finalVerdict": {
+          "firstAttemptSubmitted": false,
+          "firstAttemptBusy": false,
+          "firstAttemptResultIncrease": false,
+          "requeuedPending": false,
+          "secondAttemptPromptCleared": false,
+          "secondAttemptReferenceClearStarted": false,
+          "secondAttemptReferenceClosed": false,
+          "secondAttemptReferenceCleared": false,
+          "secondAttemptSubmitted": false,
+          "secondAttemptBusy": false,
+          "secondAttemptResultIncrease": false,
+          "finalCompleted": false,
+          "resultCountIncreasedTwice": true,
+          "noErrors": false,
+          "ok": false
+        }
+      }
+    ],
+    "pageUrl": "https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47",
+    "pageTitle": "Runway",
+    "mode": "real",
+    "requestedPrompt": "Codex manual queue test prompt :: 2026-05-23T14:16:27.238Z",
+    "repeatCount": 2,
+    "referenceFixture": {
+      "label": "runway-panel-live.png",
+      "name": "runway-panel-live.png",
+      "type": "image/png",
+      "size": 1607714,
+      "relativePath": "output/runway-panel-live.png"
+    },
+    "selectedTarget": {
+      "id": "70F0228BECC7B9AA7ECFDCD438A14E99",
+      "type": "page",
+      "title": "Runway",
+      "url": "https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47",
+      "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/70F0228BECC7B9AA7ECFDCD438A14E99"
+    },
+    "timedOut": false,
+    "interceptedBeforeGenerate": false,
+    "generateClickable": false,
+    "generateDescriptor": null,
+    "tasks": [
+      {
+        "id": 1,
+        "prompt": "Codex manual queue test prompt :: 2026-05-23T14:16:27.238Z",
+        "selectedEntryIds": [
+          "staged-1"
+        ],
+        "selectedParams": {
+          "model": "Seedance 2.0",
+          "aspect": "16:9",
+          "resolution": "720p",
+          "duration": "5s"
+        },
+        "status": "ERROR",
+        "repeatCount": 2,
+        "repeatDone": 0,
+        "note": "执行失败",
+        "error": "参考图区长时间未进入稳定完成状态。",
+        "startedAt": 0,
+        "finishedAt": 1779545892311,
+        "baselineResultCount": 0,
+        "meta": {
+          "sawBusyState": false,
+          "readyStableTicks": 0,
+          "sawResultIncrease": false
+        }
+      }
+    ],
+    "trace": [
+      {
+        "time": 1779545787535,
+        "event": "queue-start"
+      },
+      {
+        "time": 1779545788311,
+        "event": "task-picked",
+        "taskId": 1,
+        "attemptNo": 1
+      },
+      {
+        "time": 1779545788325,
+        "event": "prompt-cleared",
+        "taskId": 1,
+        "attemptNo": 1
+      },
+      {
+        "time": 1779545789374,
+        "event": "references-clear-start",
+        "taskId": 1,
+        "attemptNo": 1
+      },
+      {
+        "time": 1779545790309,
+        "event": "references-cleared",
+        "taskId": 1,
+        "attemptNo": 1
+      },
+      {
+        "time": 1779545791323,
+        "event": "param-apply-start",
+        "controlKey": "model",
+        "expectedValue": "Seedance 2.0"
+      },
+      {
+        "time": 1779545791329,
+        "event": "param-apply-skip-match",
+        "controlKey": "model",
+        "expectedValue": "Seedance 2.0",
+        "trigger": {
+          "id": "react-aria1896008214-:r9q:",
+          "tag": "button",
+          "role": null,
+          "ariaLabel": "Video models",
+          "dataTestId": "select-base-model",
+          "text": "Seedance 2.0",
+          "rect": {
+            "x": 327,
+            "y": 1091,
+            "width": 136,
+            "height": 40
+          }
+        }
+      },
+      {
+        "time": 1779545791329,
+        "event": "param-applied",
+        "taskId": 1,
+        "key": "model",
+        "value": "Seedance 2.0"
+      },
+      {
+        "time": 1779545793305,
+        "event": "references-upload-start",
+        "taskId": 1,
+        "attemptNo": 1,
+        "count": 1
+      },
+      {
+        "time": 1779545793352,
+        "event": "references-uploaded",
+        "taskId": 1,
+        "attemptNo": 1,
+        "count": 1
+      },
+      {
+        "time": 1779545892311,
+        "event": "task-error",
+        "taskId": 1,
+        "attemptNo": 1,
+        "error": "参考图区长时间未进入稳定完成状态。"
+      }
+    ],
+    "statusHistory": [
+      {
+        "time": 1779545787696,
+        "status": "PENDING",
+        "repeatDone": 0,
+        "repeatCount": 2,
+        "note": "等待调度"
+      },
+      {
+        "time": 1779545788553,
+        "status": "PENDING",
+        "repeatDone": 0,
+        "repeatCount": 2,
+        "note": "Clearing previous prompt"
+      },
+      {
+        "time": 1779545789421,
+        "status": "PENDING",
+        "repeatDone": 0,
+        "repeatCount": 2,
+        "note": "清空旧参考图"
+      },
+      {
+        "time": 1779545792003,
+        "status": "PENDING",
+        "repeatDone": 0,
+        "repeatCount": 2,
+        "note": "设置 Model"
+      },
+      {
+        "time": 1779545793745,
+        "status": "PENDING",
+        "repeatDone": 0,
+        "repeatCount": 2,
+        "note": "等待参考图缩略图加载完成"
+      },
+      {
+        "time": 1779545892473,
+        "status": "ERROR",
+        "repeatDone": 0,
+        "repeatCount": 2,
+        "note": "执行失败"
+      }
+    ],
+    "attempts": [
+      {
+        "attemptNo": 1,
+        "promptCleared": 1,
+        "referencesClearStarted": 1,
+        "referenceCloseClicks": 0,
+        "referencesCleared": 1,
+        "referencesUploaded": 1,
+        "referencesReady": 0,
+        "promptWritten": 0,
+        "generateClicks": 0,
+        "taskRunning": 0,
+        "busySeen": 0,
+        "resultIncrease": 0,
+        "repeatProgress": 0,
+        "completed": 0
+      },
+      {
+        "attemptNo": 2,
+        "promptCleared": 0,
+        "referencesClearStarted": 0,
+        "referenceCloseClicks": 0,
+        "referencesCleared": 0,
+        "referencesUploaded": 0,
+        "referencesReady": 0,
+        "promptWritten": 0,
+        "generateClicks": 0,
+        "taskRunning": 0,
+        "busySeen": 0,
+        "resultIncrease": 0,
+        "repeatProgress": 0,
+        "completed": 0
+      }
+    ],
+    "resultSignals": {
+      "available": true,
+      "primaryCount": 0,
+      "secondaryCount": 0,
+      "mediaCount": 2,
+      "cardCount": 2,
+      "totalCount": 2
+    },
+    "smokeState": {
+      "mode": "real",
+      "prompt": "Codex manual queue test prompt :: 2026-05-23T14:16:27.238Z",
+      "interceptedBeforeGenerate": false,
+      "generateClickable": false,
+      "generateDescriptor": null,
+      "taskId": null,
+      "completedAt": 0,
+      "message": ""
+    },
+    "message": "",
+    "finalVerdict": {
+      "firstAttemptSubmitted": false,
+      "firstAttemptBusy": false,
+      "firstAttemptResultIncrease": false,
+      "requeuedPending": false,
+      "secondAttemptPromptCleared": false,
+      "secondAttemptReferenceClearStarted": false,
+      "secondAttemptReferenceClosed": false,
+      "secondAttemptReferenceCleared": false,
+      "secondAttemptSubmitted": false,
+      "secondAttemptBusy": false,
+      "secondAttemptResultIncrease": false,
+      "finalCompleted": false,
+      "resultCountIncreasedTwice": true,
+      "noErrors": false,
+      "ok": false
+    }
+  },
+  "realPageSource": "selected-cdp-target",
+  "selectedTarget": {
+    "id": "70F0228BECC7B9AA7ECFDCD438A14E99",
+    "type": "page",
+    "title": "Runway",
+    "url": "https://app.runwayml.com/video-tools/teams/2560658511/ai-tools/generate?mode=tools&sessionId=d38ebb63-8c9c-4de3-8ae7-c5459fe01d47",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/70F0228BECC7B9AA7ECFDCD438A14E99"
+  }
+}

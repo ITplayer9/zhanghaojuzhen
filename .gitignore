@@ -1,0 +1,6 @@
+node_modules/
+output/
+local-test-output.txt
+raw-cdp-capture-output.txt
+raw-cdp-inspect-output.txt
+*.zip
